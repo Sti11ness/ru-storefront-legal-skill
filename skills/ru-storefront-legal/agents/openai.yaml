@@ -1,0 +1,4 @@
+interface:
+  display_name: "Russian Storefront Legal Review"
+  short_description: "Review Russian store offers, privacy, consent and cookies"
+  default_prompt: "Use $ru-storefront-legal to review the seller disclosures, order forms and cookie behavior on this Russian storefront."
